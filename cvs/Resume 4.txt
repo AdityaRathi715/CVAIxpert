@@ -1,0 +1,59 @@
+KUNAL MORE
+B.Tech. - Computer Science & Engineering
+Ph: +91-9359180067
+Email: rishipmore.1144@gmail.com
+Pune City, Maharashtra, India - 411028
+EDUCATION
+MIT School of Computing 2022 - 2026
+B.Tech. - Computer Science & Engineering | CGPA: 8.53 / 10
+12th | Percentage: 63 / 100 2022
+10th | Percentage: 87 / 100 2020
+PROJECTS
+AI Based CV and Video Resume Analysis 01 Aug, 2024 - 15 Dec, 2025
+Key Skills: NLP NLTK Python Pandas NumPy Speech recognition
+Developed an AI-powered system to streamline and enhance the recruitment process by analyzing video resumes and traditional CVs.
+Built a video-to-text conversion module using speech recognition to transcribe spoken content from video resumes.
+Applied Natural Language Processing (NLP) techniques to extract key information such as skills, experience, and job relevance from
+transcripts.
+Integrated emotion and sentiment analysis to evaluate a candidate’s tone and confidence level during their presentation.
+Designed a scoring algorithm using machine learning to perform automated CV ranking, helping recruiters prioritize top candidates
+efficiently.
+Ensured compatibility with various video formats using OpenCV and optimized the system for real-time analysis.
+Crop disease detection
+Team Size: 6
+Key Skills: Python OpenCV TensorFlow Keras CNN
+Developed a machine learning-based application to help farmers and agricultural experts detect plant diseases through image analysis.
+Built a prototype application that identifies crop diseases by analyzing leaf images using Convolutional Neural Networks (CNNs).
+Applied image preprocessing techniques (resizing, filtering, normalization) using OpenCV to enhance model accuracy.
+Trained the model on a labeled dataset of diseased and healthy plant leaves
+Enabled early diagnosis and prevention by providing disease names and basic treatment advice, supporting smart farming practices.
+AI-Based Weather Prediction App
+Key Skills: Python Pandas Scikit-learn TensorFlow/Keras Flask Matplotlib
+Built a machine learning-powered weather forecasting app that predicts key weather parameters using historical data and real-time API
+inputs.
+Collected and preprocessed weather data to train predictive models for temperature, humidity, and rainfall using regression and time
+series techniques.
+Developed and trained ML models using Scikit-learn and Keras, achieving accurate short-term forecasts.
+Integrated real-time data using the OpenWeatherMap API and visualized predictions through interactive graphs using Matplotlib(Were
+not able to execute).
+Deployed the model via a Flask-based web interface, enabling users to input their location and receive AI-generated forecasts.
+Designed for practical applications in daily planning, farming, and climate monitoring.
+PUBLICATIONS / RESEARCH / WHITE PAPERS
+WEATHER AND SOLAR RADIATION PREDICTION MODEL 01 May, 2025
+EPRA International Journal of Research and Development (IJRD) | Mentor: Dr. Sangita Patil | No. of Authors: 4
+Key Skills: Python TensorFlow Keras Scikit-learn LSTM Time Series Forecasting Solar Radiation Prediction
+Developed an AI-powered forecasting system that predicts solar irradiance and weather conditions using multi-source data from NASA
+POWER, IMD, and OpenWeatherMap.
+Implemented advanced models including LSTM and Transformer architectures to achieve high accuracy (RMSE < 50 W/m²) for Global
+Horizontal Irradiance (GHI) and other weather parameters.
+Deployed a real-time web application using FastAPI to provide location-specific insights, extreme weather alerts, and smart agricultural
+recommendations like irrigation scheduling.
+The system enhances solar energy planning and supports precision agriculture, contributing to sustainable infrastructure development.
+PERSONAL DETAILS
+Gender: Male Date of Birth: 11 Apr, 2004
+Marital Status: Single Known Languages: Hindi Marathi English German
+Current Address: S/n.266, hari om nivas , house no.8 , orient Phone Number: +91-9359180067
+villa , Sadesatra nali DP road , near Hotel Mavala ,near
+symphony hall , Hadapsar , Pune 28, Pune City, Maharashtra,
+India - 411028
+Email: rishipmore.1144@gmail.com
